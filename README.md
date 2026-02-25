@@ -28,3 +28,11 @@ Configure the pull request:
 5. Your TA reviews and merges when everything passes
 
 6. Submit the Pull Request URL in the Text input in your Assignment in TalentLMS.
+
+
+
+## When to Use Each
+
+- **Jupyter Notebook:** I choose it when I need interactive data explorers, to draw plots and add annotations between cells, or to build a report that displays results directly with effects and notes.
+
+- **Python Script:** I use it when I want to perform automatic top-down analysis, when I need to test the code using Pytest, or to benefit from reusing functions in other projects.
